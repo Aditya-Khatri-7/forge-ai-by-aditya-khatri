@@ -273,8 +273,7 @@ def require_keys(bundle: object) -> bool:
     missing = []
     if not (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")):
         missing.append("GEMINI_API_KEY")
-    if not os.getenv("GROQ_API_KEY"):
-        missing.append("GROQ_API_KEY")
+    # GROQ_API_KEY is optional: without it Gemini answers and judges.
     if missing:
         st.warning(f"Missing {', '.join(missing)} in .env or environment variables.")
         return False

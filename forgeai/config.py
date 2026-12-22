@@ -41,7 +41,7 @@ def distribution_quotas(target_count: int) -> dict[str, int]:
     }
 
 
-DEFAULT_GEMINI_MODEL = os.getenv("FORGE_GEMINI_MODEL", "gemini-2.0-flash")
+DEFAULT_GEMINI_MODEL = os.getenv("FORGE_GEMINI_MODEL", "gemini-3.8-flash")
 DEFAULT_GROQ_MODEL = os.getenv("FORGE_GROQ_MODEL", "llama-3.3-70b-versatile")
 DEFAULT_TARGET_SCORE = 0.90
 DEFAULT_MAX_ITERATIONS = 3

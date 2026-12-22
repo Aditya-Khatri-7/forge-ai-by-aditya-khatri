@@ -412,9 +412,12 @@ def build_bundle(
     groq_key: str | None,
     config: Any,
 ) -> ProviderBundle:
+    gemini = GeminiProvider(gemini_key, config.gemini_model)
+    # Fallback: with no Groq key, Gemini also acts as the primary (answering) model.
+    primary = GroqProvider(groq_key, config.groq_model) if groq_key else gemini
     return ProviderBundle(
-        primary=GroqProvider(groq_key, config.groq_model),
-        secondary=GeminiProvider(gemini_key, config.gemini_model),
+        primary=primary,
+        secondary=gemini,
         budget=BudgetTracker(
             max_tokens=config.max_tokens,
             max_latency_seconds=config.max_latency_seconds,
