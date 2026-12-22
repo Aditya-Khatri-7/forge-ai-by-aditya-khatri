@@ -35,6 +35,19 @@ git push
 
 **Live demo order:** pitch → Artifacts (score ring, tiles) → Evaluation (before/after) → Chat Runner (answer + refusal) → code tour → `pytest`.
 
+## Part 2b — Frontend mein kaunse documents upload karne hain
+**Factory page** par 2 cheezein chahiye: *brief* + *documents*.
+
+**HR demo (easy):** upload karo `demos/hr_policy/documents/` ki 3 files: `code_of_conduct.pdf`, `shore_leave_policy.pdf`, `travel_expense_policy.pdf`. Brief = `demos/hr_policy/brief.txt` ka text.
+**Ship-spares demo (tools wala):** `demos/ship_spares/documents/` ki 3 files: `spares_catalogue.csv`, `supplier_a_terms.pdf`, `supplier_b_terms.pdf`. Brief = `demos/ship_spares/brief.txt`.
+
+| Page | Upload chahiye? |
+|---|---|
+| Factory | Haan, brief + documents (live run ke liye Gemini + Groq keys chahiye) |
+| Chat Runner | Nahi, "Demo · hr_policy" chuno, documents auto-load |
+| Evaluation | Nahi, agent chuno, stored/re-evaluate dekho |
+| Artifacts & Demos | Nahi, sab pehle se committed hai |
+
 ## Part 3 — RAG pipeline in THIS project
 RAG = **Retrieval-Augmented Generation**: look up facts first, then let the LLM write the answer *from those facts only*.
 
