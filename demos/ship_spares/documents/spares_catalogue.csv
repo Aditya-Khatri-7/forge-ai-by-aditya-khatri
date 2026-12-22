@@ -1,0 +1,13 @@
+sku,part_name,category,supplier,unit_price_usd,lead_time_days,stock
+AB-100,Bearing 6204,bearings,Supplier A,48.50,12,34
+AB-101,Bearing 6305,bearings,Supplier B,62.00,9,18
+VL-210,Ball valve 1 inch,valves,Supplier A,85.75,14,22
+VL-211,Ball valve 2 inch,valves,Supplier B,119.00,18,9
+PMP-330,Centrifugal pump 24V,pumps,Supplier B,745.00,21,4
+PMP-331,Bilge pump 12V,pumps,Supplier A,310.25,12,11
+EL-440,Navigation light LED,electrical,Supplier B,54.90,7,40
+EL-441,Circuit breaker 16A,electrical,Supplier A,28.40,10,56
+SE-550,Shaft seal 35mm,seals,Supplier A,96.80,13,15
+SE-551,Shaft seal 50mm,seals,Supplier B,132.50,16,8
+HS-660,Hazardous cleaning solvent,hazardous,Supplier B,39.95,20,25
+FL-770,Fuel filter element,filters,Supplier A,22.10,11,64

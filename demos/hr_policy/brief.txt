@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff using our uploaded HR documents. It should be professional, concise, and answer only from the policies. It must refuse personal opinions, legal advice, and questions about confidential employee records that are not covered by the documents.

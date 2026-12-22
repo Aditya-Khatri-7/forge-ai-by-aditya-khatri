@@ -1,0 +1,7 @@
+Synthesize a CSV catalogue and two supplier PDFs for a demo procurement agent.
+1. spares_catalogue.csv: columns sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock. Include 12 rows.
+2. supplier_a_terms.pdf: MOQ, payment terms, warranty, lead times, returns.
+3. supplier_b_terms.pdf: MOQ, payment terms, warranty, lead times, returns, hazardous item rules.
+Use invented but internally consistent values and explicit numbers the agent can compute.
+
+Implemented deterministically in scripts/make_demo_docs.py. The generated CSV and PDFs are in documents/.

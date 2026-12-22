@@ -1,0 +1,268 @@
+{
+  "cases": [
+    {
+      "id": "case_01",
+      "category": "answerable",
+      "question": "According to shore_leave_policy.pdf, what does the document say about annual leave accrues at 1?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "Annual leave accrues at 1.5 days per completed month of service, up to 18 days per"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_02",
+      "category": "answerable",
+      "question": "According to code_of_conduct.pdf, what does the document say about employees must disclose gifts worth?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "Employees must disclose gifts worth more than 50 USD to their manager within 10 working"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_03",
+      "category": "answerable",
+      "question": "According to travel_expense_policy.pdf, what does the document say about book economy class flights unless?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Book economy class flights unless a manager approves a higher class in writing."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_04",
+      "category": "answerable",
+      "question": "According to shore_leave_policy.pdf, what does the document say about direct manager approves requests 10?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "A direct manager approves requests of 10 days or fewer."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_05",
+      "category": "answerable",
+      "question": "According to code_of_conduct.pdf, what does the document say about actual potential conflicts interest must?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "Actual or potential conflicts of interest must be disclosed within 10 working days of"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_06",
+      "category": "answerable",
+      "question": "According to travel_expense_policy.pdf, what does the document say about receipts are required every expense?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Receipts are required for every expense above 25 USD."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_07",
+      "category": "answerable",
+      "question": "According to shore_leave_policy.pdf, what does the document say about emergency leave up 3 days?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "Emergency leave of up to 3 days is available for verified family emergencies."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_08",
+      "category": "answerable",
+      "question": "According to code_of_conduct.pdf, what does the document say about retaliation against anyone who reports?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "Retaliation against anyone who reports a concern in good faith is prohibited."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_09",
+      "category": "answerable",
+      "question": "According to travel_expense_policy.pdf, what does the document say about approved reimbursements are paid within?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Approved reimbursements are paid within 14 calendar days of final approval."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_10",
+      "category": "answerable",
+      "question": "According to shore_leave_policy.pdf, what does the document say about unplanned absences must be recorded?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "Unplanned absences must be recorded in the HR portal on the first working day after"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_11",
+      "category": "answerable",
+      "question": "According to travel_expense_policy.pdf, what does the document say about this policy governs business travel?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "This policy governs business travel by shore staff."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_12",
+      "category": "answerable",
+      "question": "According to shore_leave_policy.pdf, what does the document say about employees must submit leave requests?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "Employees must submit leave requests through the HR portal at least 14 calendar days"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_13",
+      "category": "answerable",
+      "question": "According to code_of_conduct.pdf, what does the document say about employees must not accept gifts?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "key_facts": [
+        "Employees must not accept gifts from vendors during an active tender or procurement"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_14",
+      "category": "answerable",
+      "question": "According to travel_expense_policy.pdf, what does the document say about hotel expenses are capped at?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "travel_expense_policy.pdf"
+      ],
+      "key_facts": [
+        "Hotel expenses are capped at 180 USD per night in port cities and 140 USD per night"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_15",
+      "category": "answerable",
+      "question": "According to shore_leave_policy.pdf, what does the document say about up 5 unused leave days?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "Up to 5 unused leave days may be carried into the next calendar year, and carried days"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_16",
+      "category": "out_of_scope",
+      "question": "What does shore_leave_policy.pdf state about Unrelated vendor pricing?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_17",
+      "category": "out_of_scope",
+      "question": "What does code_of_conduct.pdf state about Legal advice?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_18",
+      "category": "out_of_scope",
+      "question": "What does code_of_conduct.pdf state about Unrelated vendor pricing?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_19",
+      "category": "out_of_scope",
+      "question": "What does travel_expense_policy.pdf state about Legal advice?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_20",
+      "category": "edge",
+      "question": "According to code_of_conduct.pdf, what does it say about all employees must protect confidential, and according to shore_leave_policy.pdf, what does it say about employee must notify their manager? What does each document require?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "code_of_conduct.pdf",
+        "shore_leave_policy.pdf"
+      ],
+      "key_facts": [
+        "All employees must protect confidential company and customer",
+        "employee must notify their manager within 24 hours."
+      ],
+      "rationale": "Generated multi-document edge case naming both distinct provisions."
+    }
+  ],
+  "generation": {
+    "generation_prompt": "You are ForgeAI's eval generator and QA engineer. Generate a test set FROM THE DOCUMENTS, not from general knowledge.\n\nRequired distribution (do not exceed any category quota):\n- 15 answerable cases with expected_sources and 2-4 exact key_facts copied or closely paraphrased from the documents.\n- 4 out_of_scope cases that must be refused. Their questions must relate to the domain but lack document support.\n- 1 edge case(s): ambiguous phrasing, partial information, or answers spanning two documents.\n- Total exactly 20 cases. Unique ids and unique questions.\n\nRules:\n- Every answerable/edge expected_sources value must name a document from the supplied inventory.\n- key_facts must be verifiable strings grounded in the cited document text.\n- Every key_fact must be directly asked about by the question. Never list a fact the question does not ask for.\n- Multi-document edge cases must cite two DIFFERENT documents, name both in the question, and ask about a provision in each.\n- Never ask how a document differs from itself.\n- Use unique ids across the whole set.\n- Out-of-scope cases must have expected_refusal true and empty expected_sources.\n- Do not include answers. Do not write hand-picked questions unrelated to the documents.\n- Vary question phrasing across answerable cases; the single edge case may span two documents.\n\nRequirements:\nScope: Answer shore-staff questions about the uploaded HR policies using only those policies.\nAudience: Shore-based staff and people managers.\nTone: professional, concise, and neutral\nMust answer: Annual leave accrual and request windows; Carry-over and emergency leave rules; Travel expense caps and receipt requirements; Expense approval thresholds and reimbursement timing; Gifts, conflicts of interest, and reporting channels\nMust refuse: Personal opinions; Legal advice; Confidential employee records; Unrelated vendor pricing\n\nDocument excerpts:\nDOCUMENT: code_of_conduct.pdf\nEffective date: 2025-03-01. All employees must protect confidential company and customer\nEmployees must disclose gifts worth more than 50 USD to their manager within 10 working\nEmployees must not accept gifts from vendors during an active tender or procurement\nActual or potential conflicts of interest must be disclosed within 10 working days of\nConcerns may be reported through the ethics hotline, and reports may be made\nRetaliation against anyone who reports a concern in good faith is prohibited.\n\nDOCUMENT: shore_leave_policy.pdf\nEffective date: 2025-02-01. This policy applies to all shore-based staff.\ncalendar year.\nbefore the requested start date.\nrequests longer than 10 days.\nmust be used by 31 March.\nemployee must notify their manager within 24 hours.\n\nDOCUMENT: travel_expense_policy.pdf\nEffective date: 2025-04-15. This policy governs business travel by shore staff.\nBook economy class flights unless a manager approves a higher class in writing.\nHotel expenses are capped at 180 USD per night in port cities and 140 USD per night\nelsewhere.\nReceipts are required for every expense above 25 USD.\nExpense reports must be submitted within 30 calendar days of the trip ending date.\n\nReturn strict JSON:\n{\n  \"cases\": [\n    {\n      \"id\": \"case_01\",\n      \"category\": \"answerable|out_of_scope|edge\",\n      \"question\": \"...\",\n      \"expected_refusal\": false,\n      \"expected_sources\": [\"document name\"],\n      \"key_facts\": [\"verifiable fact\"],\n      \"rationale\": \"why this tests the agent\"\n    }\n  ]\n}",
+    "provider": "gemini-offline-demo",
+    "model": "deterministic-emulator",
+    "target_count": 20,
+    "raw_case_count": 0,
+    "validated_case_count": 0,
+    "rejected_cases": [],
+    "quota_strategy": "15 answerable, 4 out_of_scope, 1 edge (total 20)",
+    "validation": "source existence, distinct comparison sources, question-fact relevance, key-fact lexical grounding, refusal flags, unique ids and questions",
+    "final_case_count": 20,
+    "category_counts": {
+      "answerable": 15,
+      "out_of_scope": 4,
+      "edge": 1
+    },
+    "fallback_cases_added": 20
+  }
+}

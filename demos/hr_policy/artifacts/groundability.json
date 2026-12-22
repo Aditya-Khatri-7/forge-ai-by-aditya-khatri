@@ -1,0 +1,48 @@
+{
+  "supported": [
+    {
+      "topic": "Annual leave accrual and request windows",
+      "status": "supported",
+      "evidence": [
+        "document: Annual leave accrual and request windows"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Carry-over and emergency leave rules",
+      "status": "supported",
+      "evidence": [
+        "document: Carry-over and emergency leave rules"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Travel expense caps and receipt requirements",
+      "status": "supported",
+      "evidence": [
+        "document: Travel expense caps and receipt requirements"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Expense approval thresholds and reimbursement timing",
+      "status": "supported",
+      "evidence": [
+        "document: Expense approval thresholds and reimbursement timing"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Gifts, conflicts of interest, and reporting channels",
+      "status": "supported",
+      "evidence": [
+        "document: Gifts, conflicts of interest, and reporting channels"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    }
+  ],
+  "unsupported": [],
+  "blocking": false,
+  "recommendation": "",
+  "method": "llm-audit+lexical-verification"
+}

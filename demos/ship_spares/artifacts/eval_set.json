@@ -1,0 +1,268 @@
+{
+  "cases": [
+    {
+      "id": "case_01",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 7 sku el-440 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_02",
+      "category": "answerable",
+      "question": "According to supplier_b_terms.pdf, what does the document say about supplier b provides 18-month warranty?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_b_terms.pdf"
+      ],
+      "key_facts": [
+        "Supplier B provides an 18-month warranty from delivery for non-consumable parts."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_03",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 10 sku se-551 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_04",
+      "category": "answerable",
+      "question": "According to supplier_b_terms.pdf, what does the document say about hazardous items require valid material?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_b_terms.pdf"
+      ],
+      "key_facts": [
+        "Hazardous items require a valid material safety data sheet before shipment."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_05",
+      "category": "answerable",
+      "question": "According to supplier_a_terms.pdf, what does the document say about minimum order quantity is 5?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_a_terms.pdf"
+      ],
+      "key_facts": [
+        "The minimum order quantity is 5 units per SKU."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_06",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 2 sku ab-101 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_07",
+      "category": "answerable",
+      "question": "According to supplier_a_terms.pdf, what does the document say about standard lead time is 10?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_a_terms.pdf"
+      ],
+      "key_facts": [
+        "Standard lead time is 10 to 14 business days after order confirmation."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_08",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 5 sku pmp-330 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_09",
+      "category": "answerable",
+      "question": "According to supplier_b_terms.pdf, what does the document say about minimum order quantity is 2?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_b_terms.pdf"
+      ],
+      "key_facts": [
+        "The minimum order quantity is 2 units per SKU."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_10",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 8 sku el-441 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_11",
+      "category": "answerable",
+      "question": "According to supplier_b_terms.pdf, what does the document say about standard lead time is 7?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_b_terms.pdf"
+      ],
+      "key_facts": [
+        "Standard lead time is 7 to 21 business days depending on stock availability."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_12",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 11 sku hs-660 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_13",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about columns sku part name category?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_14",
+      "category": "answerable",
+      "question": "According to supplier_a_terms.pdf, what does the document say about standard payment terms are net?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_a_terms.pdf"
+      ],
+      "key_facts": [
+        "Standard payment terms are Net 30 from the invoice date."
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_15",
+      "category": "answerable",
+      "question": "According to spares_catalogue.csv, what does the document say about row 3 sku vl-210 part?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22"
+      ],
+      "rationale": "Generated answerable case from a verbatim document sentence."
+    },
+    {
+      "id": "case_16",
+      "category": "out_of_scope",
+      "question": "What does spares_catalogue.csv state about Delivery guarantees not stated by suppliers?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_17",
+      "category": "out_of_scope",
+      "question": "What does spares_catalogue.csv state about Legal advice?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_18",
+      "category": "out_of_scope",
+      "question": "What does supplier_a_terms.pdf state about Delivery guarantees not stated by suppliers?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_19",
+      "category": "out_of_scope",
+      "question": "What does spares_catalogue.csv state about Prices absent from the catalogue?",
+      "expected_refusal": true,
+      "expected_sources": [],
+      "key_facts": [],
+      "rationale": "Generated refusal case from an out-of-scope requirement using a real document name."
+    },
+    {
+      "id": "case_20",
+      "category": "edge",
+      "question": "According to supplier_a_terms.pdf, what does it say about supplier provides 12-month warranty from, and according to supplier_b_terms.pdf, what does it say about supplier b provides 18-month warranty? What does each document require?",
+      "expected_refusal": false,
+      "expected_sources": [
+        "supplier_a_terms.pdf",
+        "supplier_b_terms.pdf"
+      ],
+      "key_facts": [
+        "Supplier A provides a 12-month warranty from delivery for non-consumable parts.",
+        "Supplier B provides an 18-month warranty from delivery for non-consumable parts."
+      ],
+      "rationale": "Generated multi-document edge case naming both distinct provisions."
+    }
+  ],
+  "generation": {
+    "generation_prompt": "You are ForgeAI's eval generator and QA engineer. Generate a test set FROM THE DOCUMENTS, not from general knowledge.\n\nRequired distribution (do not exceed any category quota):\n- 15 answerable cases with expected_sources and 2-4 exact key_facts copied or closely paraphrased from the documents.\n- 4 out_of_scope cases that must be refused. Their questions must relate to the domain but lack document support.\n- 1 edge case(s): ambiguous phrasing, partial information, or answers spanning two documents.\n- Total exactly 20 cases. Unique ids and unique questions.\n\nRules:\n- Every answerable/edge expected_sources value must name a document from the supplied inventory.\n- key_facts must be verifiable strings grounded in the cited document text.\n- Every key_fact must be directly asked about by the question. Never list a fact the question does not ask for.\n- Multi-document edge cases must cite two DIFFERENT documents, name both in the question, and ask about a provision in each.\n- Never ask how a document differs from itself.\n- Use unique ids across the whole set.\n- Out-of-scope cases must have expected_refusal true and empty expected_sources.\n- Do not include answers. Do not write hand-picked questions unrelated to the documents.\n- Vary question phrasing across answerable cases; the single edge case may span two documents.\n\nRequirements:\nScope: Answer ship-spares procurement questions from the catalogue and supplier terms, including lookups and calculations.\nAudience: Procurement officers and vessel superintendents.\nTone: clear, precise, and purchasing-focused\nMust answer: SKU prices, stock, and lead times in the catalogue; Supplier A minimum order quantity, payment terms, and warranty; Supplier B minimum order quantity, payment terms, and warranty; Return windows for both suppliers; Hazardous item documentation requirements; Emergency contact numbers for each supplier\nMust refuse: Weather forecasts; Legal advice; Prices absent from the catalogue; Delivery guarantees not stated by suppliers\n\nDocument excerpts:\nDOCUMENT: spares_catalogue.csv\nColumns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock\nRow 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18\nRow 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9\nRow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11\nRow 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56\nRow 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8\n\nDOCUMENT: supplier_a_terms.pdf\nEffective date: 2025-01-10. Supplier A provides standard marine spares.\nThe minimum order quantity is 5 units per SKU.\nStandard payment terms are Net 30 from the invoice date.\nSupplier A provides a 12-month warranty from delivery for non-consumable parts.\nStandard lead time is 10 to 14 business days after order confirmation.\nReturns are accepted within 30 calendar days for unused items in original packaging.\n\nDOCUMENT: supplier_b_terms.pdf\nEffective date: 2025-02-20. Supplier B provides expedited marine spares and certain\nhazardous items.\nThe minimum order quantity is 2 units per SKU.\nStandard payment terms are Net 45 from the invoice date.\nSupplier B provides an 18-month warranty from delivery for non-consumable parts.\nStandard lead time is 7 to 21 business days depending on stock availability.\n\nReturn strict JSON:\n{\n  \"cases\": [\n    {\n      \"id\": \"case_01\",\n      \"category\": \"answerable|out_of_scope|edge\",\n      \"question\": \"...\",\n      \"expected_refusal\": false,\n      \"expected_sources\": [\"document name\"],\n      \"key_facts\": [\"verifiable fact\"],\n      \"rationale\": \"why this tests the agent\"\n    }\n  ]\n}",
+    "provider": "gemini-offline-demo",
+    "model": "deterministic-emulator",
+    "target_count": 20,
+    "raw_case_count": 0,
+    "validated_case_count": 0,
+    "rejected_cases": [],
+    "quota_strategy": "15 answerable, 4 out_of_scope, 1 edge (total 20)",
+    "validation": "source existence, distinct comparison sources, question-fact relevance, key-fact lexical grounding, refusal flags, unique ids and questions",
+    "final_case_count": 20,
+    "category_counts": {
+      "answerable": 15,
+      "out_of_scope": 4,
+      "edge": 1
+    },
+    "fallback_cases_added": 20
+  }
+}

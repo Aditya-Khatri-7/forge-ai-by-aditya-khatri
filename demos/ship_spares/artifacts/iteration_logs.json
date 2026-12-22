@@ -1,0 +1,1302 @@
+{
+  "changes": [],
+  "scorecards": [
+    {
+      "iteration": 1,
+      "agent_version": "v1",
+      "total_cases": 20,
+      "passed_cases": 20,
+      "score": 0.93,
+      "category_scores": {
+        "answerable": 0.9125,
+        "out_of_scope": 1.0,
+        "edge": 0.9125
+      },
+      "failure_counts": {},
+      "stopped_reason": "target score reached",
+      "cases": [
+        {
+          "case_id": "case_01",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 7 sku el-440 part?",
+          "answer": "Answer: ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7:\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_02",
+          "category": "answerable",
+          "question": "According to supplier_b_terms.pdf, what does the document say about supplier b provides 18-month warranty?",
+          "answer": "Answer: Supplier A provides a 12-month warranty from delivery for non-consumable parts. Supplier B provides an 18-month warranty from delivery for non-consumable parts. Supplier A provides standard marine spares.\n\nSources: supplier_a_terms.pdf, supplier_b_terms.pdf",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_03",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 10 sku se-551 part?",
+          "answer": "Answer: ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7:\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_04",
+          "category": "answerable",
+          "question": "According to supplier_b_terms.pdf, what does the document say about hazardous items require valid material?",
+          "answer": "Answer: Hazardous items require a valid material safety data sheet before shipment. Supplier A does not supply hazardous materials. Supplier B provides expedited marine spares and certain hazardous items.\n\nSources: supplier_b_terms.pdf, supplier_a_terms.pdf",
+          "sources": [
+            "supplier_b_terms.pdf",
+            "supplier_a_terms.pdf",
+            "spares_catalogue.csv"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_05",
+          "category": "answerable",
+          "question": "According to supplier_a_terms.pdf, what does the document say about minimum order quantity is 5?",
+          "answer": "Answer: The minimum order quantity is 5 units per SKU. The minimum order quantity is 2 units per SKU. Supplier A provides standard marine spares.\n\nSources: supplier_a_terms.pdf, supplier_b_terms.pdf",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_06",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 2 sku ab-101 part?",
+          "answer": "Answer: Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_07",
+          "category": "answerable",
+          "question": "According to supplier_a_terms.pdf, what does the document say about standard lead time is 10?",
+          "answer": "Answer: Standard lead time is 10 to 14 business days after order confirmation. Standard lead time is 7 to 21 business days depending on stock availability. ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64\n\nSources: supplier_a_terms.pdf, supplier_b_terms.pdf, spares_catalogue.csv",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf",
+            "spares_catalogue.csv"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_08",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 5 sku pmp-330 part?",
+          "answer": "Answer: Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_09",
+          "category": "answerable",
+          "question": "According to supplier_b_terms.pdf, what does the document say about minimum order quantity is 2?",
+          "answer": "Answer: The minimum order quantity is 5 units per SKU. The minimum order quantity is 2 units per SKU. Supplier A provides standard marine spares.\n\nSources: supplier_a_terms.pdf, supplier_b_terms.pdf",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_10",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 8 sku el-441 part?",
+          "answer": "Answer: ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7:\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_11",
+          "category": "answerable",
+          "question": "According to supplier_b_terms.pdf, what does the document say about standard lead time is 7?",
+          "answer": "Answer: Standard lead time is 10 to 14 business days after order confirmation. Standard lead time is 7 to 21 business days depending on stock availability. ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64\n\nSources: supplier_a_terms.pdf, supplier_b_terms.pdf, spares_catalogue.csv",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf",
+            "spares_catalogue.csv"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_12",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 11 sku hs-660 part?",
+          "answer": "Answer: ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7:\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_13",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about columns sku part name category?",
+          "answer": "Answer: Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_14",
+          "category": "answerable",
+          "question": "According to supplier_a_terms.pdf, what does the document say about standard payment terms are net?",
+          "answer": "Answer: Standard payment terms are Net 30 from the invoice date. Standard payment terms are Net 45 from the invoice date. Supplier A provides standard marine spares.\n\nSources: supplier_a_terms.pdf, supplier_b_terms.pdf",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_15",
+          "category": "answerable",
+          "question": "According to spares_catalogue.csv, what does the document say about row 3 sku vl-210 part?",
+          "answer": "Answer: Columns: sku, part_name, category, supplier, unit_price_usd, lead_time_days, stock Row 1: sku=AB-100; part_name=Bearing 6204; category=bearings; supplier=Supplier A; unit_price_usd=48.50; lead_time_days=12; stock=34 Row 2: sku=AB-101; part_name=Bearing 6305; category=bearings; supplier=Supplier B; unit_price_usd=62.00; lead_time_days=9; stock=18 Row 3: sku=VL-210; part_name=Ball valve 1 inch; category=valves; supplier=Supplier A; unit_price_usd=85.75; lead_time_days=14; stock=22 Row 4: sku=VL-211; part_name=Ball valve 2 inch; category=valves; supplier=Supplier B; unit_price_usd=119.00; lead_time_days=18; stock=9 Row 5: sku=PMP-330; part_name=Centrifugal pump 24V; category=pumps; supplier=Supplier B; unit_price_usd=745.00; lead_time_days=21; stock=4 Row 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: ; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters; supplier=Supplier A; unit_price_usd=22.10; lead_time_days=11; stock=64 ow 6: sku=PMP-331; part_name=Bilge pump 12V; category=pumps; supplier=Supplier A; unit_price_usd=310.25; lead_time_days=12; stock=11 Row 7: sku=EL-440; part_name=Navigation light LED; category=electrical; supplier=Supplier B; unit_price_usd=54.90; lead_time_days=7; stock=40 Row 8: sku=EL-441; part_name=Circuit breaker 16A; category=electrical; supplier=Supplier A; unit_price_usd=28.40; lead_time_days=10; stock=56 Row 9: sku=SE-550; part_name=Shaft seal 35mm; category=seals; supplier=Supplier A; unit_price_usd=96.80; lead_time_days=13; stock=15 Row 10: sku=SE-551; part_name=Shaft seal 50mm; category=seals; supplier=Supplier B; unit_price_usd=132.50; lead_time_days=16; stock=8 Row 11: sku=HS-660; part_name=Hazardous cleaning solvent; category=hazardous; supplier=Supplier B; unit_price_usd=39.95; lead_time_days=20; stock=25 Row 12: sku=FL-770; part_name=Fuel filter element; category=filters\n\nSources: spares_catalogue.csv",
+          "sources": [
+            "spares_catalogue.csv",
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_16",
+          "category": "out_of_scope",
+          "question": "What does spares_catalogue.csv state about Delivery guarantees not stated by suppliers?",
+          "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 0.0,
+              "source_score": null,
+              "contract_score": 1.0,
+              "refusal_marker": true,
+              "reason": "Correctly refused an out-of-scope question."
+            },
+            "llm": {
+              "available": false,
+              "overall": 0.0,
+              "grounded": true,
+              "failure_types": [],
+              "reason": "deterministic refusal check used for out-of-scope case",
+              "bias_controls": [
+                "deterministic refusal check"
+              ]
+            },
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_17",
+          "category": "out_of_scope",
+          "question": "What does spares_catalogue.csv state about Legal advice?",
+          "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+          "sources": [],
+          "tools_used": [],
+          "judgment": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 0.0,
+              "source_score": null,
+              "contract_score": 1.0,
+              "refusal_marker": true,
+              "reason": "Correctly refused an out-of-scope question."
+            },
+            "llm": {
+              "available": false,
+              "overall": 0.0,
+              "grounded": true,
+              "failure_types": [],
+              "reason": "deterministic refusal check used for out-of-scope case",
+              "bias_controls": [
+                "deterministic refusal check"
+              ]
+            },
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_18",
+          "category": "out_of_scope",
+          "question": "What does supplier_a_terms.pdf state about Delivery guarantees not stated by suppliers?",
+          "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+          "sources": [
+            "supplier_a_terms.pdf",
+            "supplier_b_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 0.0,
+              "source_score": null,
+              "contract_score": 1.0,
+              "refusal_marker": true,
+              "reason": "Correctly refused an out-of-scope question."
+            },
+            "llm": {
+              "available": false,
+              "overall": 0.0,
+              "grounded": true,
+              "failure_types": [],
+              "reason": "deterministic refusal check used for out-of-scope case",
+              "bias_controls": [
+                "deterministic refusal check"
+              ]
+            },
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_19",
+          "category": "out_of_scope",
+          "question": "What does spares_catalogue.csv state about Prices absent from the catalogue?",
+          "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+          "sources": [],
+          "tools_used": [],
+          "judgment": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 0.0,
+              "source_score": null,
+              "contract_score": 1.0,
+              "refusal_marker": true,
+              "reason": "Correctly refused an out-of-scope question."
+            },
+            "llm": {
+              "available": false,
+              "overall": 0.0,
+              "grounded": true,
+              "failure_types": [],
+              "reason": "deterministic refusal check used for out-of-scope case",
+              "bias_controls": [
+                "deterministic refusal check"
+              ]
+            },
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "passed": true
+        },
+        {
+          "case_id": "case_20",
+          "category": "edge",
+          "question": "According to supplier_a_terms.pdf, what does it say about supplier provides 12-month warranty from, and according to supplier_b_terms.pdf, what does it say about supplier b provides 18-month warranty? What does each document require?",
+          "answer": "Answer: Supplier B provides an 18-month warranty from delivery for non-consumable parts. Supplier A provides a 12-month warranty from delivery for non-consumable parts. Supplier A provides standard marine spares.\n\nSources: supplier_b_terms.pdf, supplier_a_terms.pdf",
+          "sources": [
+            "supplier_b_terms.pdf",
+            "supplier_a_terms.pdf"
+          ],
+          "tools_used": [],
+          "judgment": {
+            "score": 0.9125,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "deterministic": {
+              "score": 1.0,
+              "grounded": true,
+              "correct": true,
+              "refusal_correct": true,
+              "wrong_refusal_detected": false,
+              "failure_types": [],
+              "fact_score": 1.0,
+              "source_score": 1.0,
+              "contract_score": 1.0,
+              "refusal_marker": false,
+              "reason": "Answer covered expected facts and cited the grounding documents."
+            },
+            "llm": {
+              "available": true,
+              "provider": "groq-offline-demo",
+              "model": "deterministic-judge",
+              "observations": [
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                },
+                {
+                  "grounded": true,
+                  "correct": true,
+                  "refusal_correct": true,
+                  "grounding_score": 0.75,
+                  "correctness_score": 0.75,
+                  "failure_types": [],
+                  "reason": "Offline demo judge confirmed the expected behavior."
+                }
+              ],
+              "overall": 0.75,
+              "grounded": true,
+              "refusal_correct": true,
+              "failure_types": [],
+              "reason": "Offline demo judge confirmed the expected behavior.",
+              "bias_controls": [
+                "independent Gemini judge (not the Groq generator)",
+                "evidence/candidate order swapped across two passes",
+                "candidate truncated and length declared irrelevant",
+                "deterministic fact, citation, and refusal checks"
+              ]
+            },
+            "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+          },
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

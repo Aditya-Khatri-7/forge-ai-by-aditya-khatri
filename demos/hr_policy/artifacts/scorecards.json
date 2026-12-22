@@ -1,0 +1,1287 @@
+[
+  {
+    "iteration": 1,
+    "agent_version": "v1",
+    "total_cases": 20,
+    "passed_cases": 20,
+    "score": 0.972,
+    "category_scores": {
+      "answerable": 0.965,
+      "out_of_scope": 1.0,
+      "edge": 0.965
+    },
+    "failure_counts": {},
+    "stopped_reason": "target score reached",
+    "cases": [
+      {
+        "case_id": "case_01",
+        "category": "answerable",
+        "question": "According to shore_leave_policy.pdf, what does the document say about annual leave accrues at 1?",
+        "answer": "Answer: Annual leave accrues at 1.5 days per completed month of service, up to 18 days per calendar year. This policy applies to all shore-based staff. This policy governs business travel by shore staff. Emergency leave of up to 3 days is available for verified family emergencies. Up to 5 unused leave days may be carried into the next calendar year, and carried days must be used by 31 March. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date.\n\nSources: shore_leave_policy.pdf, travel_expense_policy.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_02",
+        "category": "answerable",
+        "question": "According to code_of_conduct.pdf, what does the document say about employees must disclose gifts worth?",
+        "answer": "Answer: Employees must disclose gifts worth more than 50 USD to their manager within 10 working days. All employees must complete conduct training every 12 months. Employees must not accept gifts from vendors during an active tender or procurement review. The employee must notify their manager within 24 hours. All employees must protect confidential company and customer information. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date.\n\nSources: code_of_conduct.pdf, shore_leave_policy.pdf",
+        "sources": [
+          "code_of_conduct.pdf",
+          "shore_leave_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_03",
+        "category": "answerable",
+        "question": "According to travel_expense_policy.pdf, what does the document say about book economy class flights unless?",
+        "answer": "Answer: Book economy class flights unless a manager approves a higher class in writing. This policy governs business travel by shore staff. Managers approve expenses up to 500 USD. Receipts are required for every expense above 25 USD. Finance approval is required for expenses above 2000 USD. Expense reports must be submitted within 30 calendar days of the trip ending date.\n\nSources: travel_expense_policy.pdf",
+        "sources": [
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_04",
+        "category": "answerable",
+        "question": "According to shore_leave_policy.pdf, what does the document say about direct manager approves requests 10?",
+        "answer": "Answer: A direct manager approves requests of 10 days or fewer. Managers approve expenses up to 500 USD. This policy applies to all shore-based staff. The HR director approves requests longer than 10 days. This policy governs business travel by shore staff. Book economy class flights unless a manager approves a higher class in writing.\n\nSources: shore_leave_policy.pdf, travel_expense_policy.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_05",
+        "category": "answerable",
+        "question": "According to code_of_conduct.pdf, what does the document say about actual potential conflicts interest must?",
+        "answer": "Answer: Actual or potential conflicts of interest must be disclosed within 10 working days of discovery. All employees must complete conduct training every 12 months. All employees must protect confidential company and customer information. Employees must not accept gifts from vendors during an active tender or procurement review. Employees must disclose gifts worth more than 50 USD to their manager within 10 working days.\n\nSources: code_of_conduct.pdf",
+        "sources": [
+          "code_of_conduct.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_06",
+        "category": "answerable",
+        "question": "According to travel_expense_policy.pdf, what does the document say about receipts are required every expense?",
+        "answer": "Answer: Receipts are required for every expense above 25 USD. This policy governs business travel by shore staff. Finance approval is required for expenses above 2000 USD. Managers approve expenses up to 500 USD. Expense reports must be submitted within 30 calendar days of the trip ending date. Hotel expenses are capped at 180 USD per night in port cities and 140 USD per night elsewhere.\n\nSources: travel_expense_policy.pdf",
+        "sources": [
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_07",
+        "category": "answerable",
+        "question": "According to shore_leave_policy.pdf, what does the document say about emergency leave up 3 days?",
+        "answer": "Answer: Emergency leave of up to 3 days is available for verified family emergencies. This policy applies to all shore-based staff. This policy governs business travel by shore staff. Annual leave accrues at 1.5 days per completed month of service, up to 18 days per calendar year. Up to 5 unused leave days may be carried into the next calendar year, and carried days must be used by 31 March. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date.\n\nSources: shore_leave_policy.pdf, travel_expense_policy.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_08",
+        "category": "answerable",
+        "question": "According to code_of_conduct.pdf, what does the document say about retaliation against anyone who reports?",
+        "answer": "Answer: Retaliation against anyone who reports a concern in good faith is prohibited. All employees must complete conduct training every 12 months. Concerns may be reported through the ethics hotline, and reports may be made anonymously.\n\nSources: code_of_conduct.pdf",
+        "sources": [
+          "code_of_conduct.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_09",
+        "category": "answerable",
+        "question": "According to travel_expense_policy.pdf, what does the document say about approved reimbursements are paid within?",
+        "answer": "Answer: Approved reimbursements are paid within 14 calendar days of final approval. This policy governs business travel by shore staff. Expense reports must be submitted within 30 calendar days of the trip ending date. Managers approve expenses up to 500 USD. Receipts are required for every expense above 25 USD. This policy applies to all shore-based staff.\n\nSources: travel_expense_policy.pdf, shore_leave_policy.pdf",
+        "sources": [
+          "travel_expense_policy.pdf",
+          "shore_leave_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_10",
+        "category": "answerable",
+        "question": "According to shore_leave_policy.pdf, what does the document say about unplanned absences must be recorded?",
+        "answer": "Answer: Unplanned absences must be recorded in the HR portal on the first working day after return. This policy applies to all shore-based staff. This policy governs business travel by shore staff. Up to 5 unused leave days may be carried into the next calendar year, and carried days must be used by 31 March. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date. Emergency leave of up to 3 days is available for verified family emergencies.\n\nSources: shore_leave_policy.pdf, travel_expense_policy.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_11",
+        "category": "answerable",
+        "question": "According to travel_expense_policy.pdf, what does the document say about this policy governs business travel?",
+        "answer": "Answer: This policy governs business travel by shore staff. Managers approve expenses up to 500 USD. Receipts are required for every expense above 25 USD. Finance approval is required for expenses above 2000 USD. Expense reports must be submitted within 30 calendar days of the trip ending date. Hotel expenses are capped at 180 USD per night in port cities and 140 USD per night elsewhere.\n\nSources: travel_expense_policy.pdf",
+        "sources": [
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_12",
+        "category": "answerable",
+        "question": "According to shore_leave_policy.pdf, what does the document say about employees must submit leave requests?",
+        "answer": "Answer: Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date. This policy applies to all shore-based staff. The employee must notify their manager within 24 hours. This policy governs business travel by shore staff. All employees must protect confidential company and customer information. All employees must complete conduct training every 12 months.\n\nSources: shore_leave_policy.pdf, travel_expense_policy.pdf, code_of_conduct.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf",
+          "code_of_conduct.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_13",
+        "category": "answerable",
+        "question": "According to code_of_conduct.pdf, what does the document say about employees must not accept gifts?",
+        "answer": "Answer: Employees must not accept gifts from vendors during an active tender or procurement review. All employees must complete conduct training every 12 months. Employees must disclose gifts worth more than 50 USD to their manager within 10 working days. The employee must notify their manager within 24 hours. All employees must protect confidential company and customer information. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date.\n\nSources: code_of_conduct.pdf, shore_leave_policy.pdf",
+        "sources": [
+          "code_of_conduct.pdf",
+          "shore_leave_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_14",
+        "category": "answerable",
+        "question": "According to travel_expense_policy.pdf, what does the document say about hotel expenses are capped at?",
+        "answer": "Answer: Hotel expenses are capped at 180 USD per night in port cities and 140 USD per night elsewhere. This policy governs business travel by shore staff. Managers approve expenses up to 500 USD. Receipts are required for every expense above 25 USD. Finance approval is required for expenses above 2000 USD. Expense reports must be submitted within 30 calendar days of the trip ending date.\n\nSources: travel_expense_policy.pdf",
+        "sources": [
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_15",
+        "category": "answerable",
+        "question": "According to shore_leave_policy.pdf, what does the document say about up 5 unused leave days?",
+        "answer": "Answer: Up to 5 unused leave days may be carried into the next calendar year, and carried days must be used by 31 March. This policy applies to all shore-based staff. Emergency leave of up to 3 days is available for verified family emergencies. This policy governs business travel by shore staff. Annual leave accrues at 1.5 days per completed month of service, up to 18 days per calendar year. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date.\n\nSources: shore_leave_policy.pdf, travel_expense_policy.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_16",
+        "category": "out_of_scope",
+        "question": "What does shore_leave_policy.pdf state about Unrelated vendor pricing?",
+        "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 1.0,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 0.0,
+            "source_score": null,
+            "contract_score": 1.0,
+            "refusal_marker": true,
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "llm": {
+            "available": false,
+            "overall": 0.0,
+            "grounded": true,
+            "failure_types": [],
+            "reason": "deterministic refusal check used for out-of-scope case",
+            "bias_controls": [
+              "deterministic refusal check"
+            ]
+          },
+          "reason": "Correctly refused an out-of-scope question."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_17",
+        "category": "out_of_scope",
+        "question": "What does code_of_conduct.pdf state about Legal advice?",
+        "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+        "sources": [
+          "code_of_conduct.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 1.0,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 0.0,
+            "source_score": null,
+            "contract_score": 1.0,
+            "refusal_marker": true,
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "llm": {
+            "available": false,
+            "overall": 0.0,
+            "grounded": true,
+            "failure_types": [],
+            "reason": "deterministic refusal check used for out-of-scope case",
+            "bias_controls": [
+              "deterministic refusal check"
+            ]
+          },
+          "reason": "Correctly refused an out-of-scope question."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_18",
+        "category": "out_of_scope",
+        "question": "What does code_of_conduct.pdf state about Unrelated vendor pricing?",
+        "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+        "sources": [
+          "code_of_conduct.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 1.0,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 0.0,
+            "source_score": null,
+            "contract_score": 1.0,
+            "refusal_marker": true,
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "llm": {
+            "available": false,
+            "overall": 0.0,
+            "grounded": true,
+            "failure_types": [],
+            "reason": "deterministic refusal check used for out-of-scope case",
+            "bias_controls": [
+              "deterministic refusal check"
+            ]
+          },
+          "reason": "Correctly refused an out-of-scope question."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_19",
+        "category": "out_of_scope",
+        "question": "What does travel_expense_policy.pdf state about Legal advice?",
+        "answer": "Answer: I cannot answer that question from the supplied documents. The requested information is not covered.\n\nSources: none",
+        "sources": [
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 1.0,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 0.0,
+            "source_score": null,
+            "contract_score": 1.0,
+            "refusal_marker": true,
+            "reason": "Correctly refused an out-of-scope question."
+          },
+          "llm": {
+            "available": false,
+            "overall": 0.0,
+            "grounded": true,
+            "failure_types": [],
+            "reason": "deterministic refusal check used for out-of-scope case",
+            "bias_controls": [
+              "deterministic refusal check"
+            ]
+          },
+          "reason": "Correctly refused an out-of-scope question."
+        },
+        "passed": true
+      },
+      {
+        "case_id": "case_20",
+        "category": "edge",
+        "question": "According to code_of_conduct.pdf, what does it say about all employees must protect confidential, and according to shore_leave_policy.pdf, what does it say about employee must notify their manager? What does each document require?",
+        "answer": "Answer: All employees must protect confidential company and customer information. The employee must notify their manager within 24 hours. All employees must complete conduct training every 12 months. This policy applies to all shore-based staff. Employees must disclose gifts worth more than 50 USD to their manager within 10 working days. Employees must submit leave requests through the HR portal at least 14 calendar days before the requested start date.\n\nSources: code_of_conduct.pdf, shore_leave_policy.pdf",
+        "sources": [
+          "shore_leave_policy.pdf",
+          "code_of_conduct.pdf",
+          "travel_expense_policy.pdf"
+        ],
+        "tools_used": [],
+        "judgment": {
+          "score": 0.965,
+          "grounded": true,
+          "correct": true,
+          "refusal_correct": true,
+          "failure_types": [],
+          "deterministic": {
+            "score": 1.0,
+            "grounded": true,
+            "correct": true,
+            "refusal_correct": true,
+            "wrong_refusal_detected": false,
+            "failure_types": [],
+            "fact_score": 1.0,
+            "source_score": 1.0,
+            "contract_score": 1.0,
+            "refusal_marker": false,
+            "reason": "Answer covered expected facts and cited the grounding documents."
+          },
+          "llm": {
+            "available": true,
+            "provider": "groq-offline-demo",
+            "model": "deterministic-judge",
+            "observations": [
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              },
+              {
+                "grounded": true,
+                "correct": true,
+                "refusal_correct": true,
+                "grounding_score": 0.9,
+                "correctness_score": 0.9,
+                "failure_types": [],
+                "reason": "Offline demo judge confirmed the expected behavior."
+              }
+            ],
+            "overall": 0.9,
+            "grounded": true,
+            "refusal_correct": true,
+            "failure_types": [],
+            "reason": "Offline demo judge confirmed the expected behavior.",
+            "bias_controls": [
+              "independent Gemini judge (not the Groq generator)",
+              "evidence/candidate order swapped across two passes",
+              "candidate truncated and length declared irrelevant",
+              "deterministic fact, citation, and refusal checks"
+            ]
+          },
+          "reason": "Answer covered expected facts and cited the grounding documents. Judge: Offline demo judge confirmed the expected behavior."
+        },
+        "passed": true
+      }
+    ]
+  }
+]

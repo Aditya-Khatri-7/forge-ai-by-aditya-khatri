@@ -1,0 +1,56 @@
+{
+  "supported": [
+    {
+      "topic": "SKU prices, stock, and lead times in the catalogue",
+      "status": "supported",
+      "evidence": [
+        "document: SKU prices, stock, and lead times in the catalogue"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Supplier A minimum order quantity, payment terms, and warranty",
+      "status": "supported",
+      "evidence": [
+        "document: Supplier A minimum order quantity, payment terms, and warranty"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Supplier B minimum order quantity, payment terms, and warranty",
+      "status": "supported",
+      "evidence": [
+        "document: Supplier B minimum order quantity, payment terms, and warranty"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Return windows for both suppliers",
+      "status": "supported",
+      "evidence": [
+        "document: Return windows for both suppliers"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Hazardous item documentation requirements",
+      "status": "supported",
+      "evidence": [
+        "document: Hazardous item documentation requirements"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    },
+    {
+      "topic": "Emergency contact numbers for each supplier",
+      "status": "supported",
+      "evidence": [
+        "document: Emergency contact numbers for each supplier"
+      ],
+      "reason": "The topic is directly covered by the supplied documents."
+    }
+  ],
+  "unsupported": [],
+  "blocking": false,
+  "recommendation": "",
+  "method": "llm-audit+lexical-verification"
+}

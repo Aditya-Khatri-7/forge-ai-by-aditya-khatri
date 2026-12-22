@@ -1,0 +1,7 @@
+Synthesize three short fictional HR policy PDFs for a demo agent.
+1. shore_leave_policy.pdf: annual leave accrual, request windows, carry-over, approval, emergency leave.
+2. travel_expense_policy.pdf: eligible expenses, receipts, caps, approval thresholds, reimbursement time.
+3. code_of_conduct.pdf: confidentiality, gifts, conflicts of interest, reporting channel.
+Use realistic but invented company values, section headings, and effective dates. Keep each document 250-400 words.
+
+Implemented deterministically in scripts/make_demo_docs.py. The generated PDFs are in documents/.
