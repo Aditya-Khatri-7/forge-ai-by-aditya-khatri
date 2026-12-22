@@ -137,6 +137,13 @@ st.markdown(
       .page-head h1 { font-size:26px; }
       div[data-testid="stHorizontalBlock"]:has(.brand) { flex-wrap:wrap; }
     }
+    
+    .flow { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:8px 0 6px; }
+    .flow .node { position:relative; background:var(--panel); border:1px solid var(--line); border-top:3px solid var(--acc); border-radius:12px; padding:10px 12px; }
+    .flow .node b { display:block; font:700 12px 'JetBrains Mono',monospace; color:var(--acc); }
+    .flow .node span { display:block; font-size:12px; color:var(--muted); margin-top:4px; }
+    .flow .arrow { display:none; align-self:center; color:var(--acc2); font:700 18px 'JetBrains Mono',monospace; }
+    .flow .loop { grid-column:1 / -1; text-align:center; color:var(--acc2); font:600 12px 'JetBrains Mono',monospace; border:1px dashed var(--line); border-radius:10px; padding:6px; }
         </style>
     """,
     unsafe_allow_html=True,
@@ -737,6 +744,36 @@ def chat_page(config: FactoryConfig, bundle: object) -> None:
         )
 
 
+def pipeline_diagram() -> None:
+    nodes = [
+        ("1 Intake", "brief to requirements"),
+        ("2 Groundability", "docs cover the topics?"),
+        ("3 Generate", "prompt, retrieval, tools"),
+        ("4 Evals", "20 cases: 15 / 4 / 1"),
+        ("5 Judge", "rules + 2 swapped LLM passes"),
+        ("6 Optimize", "patch failures, re-test"),
+        ("7 Report", "honest scores"),
+        ("8 Runner", "chat + evaluation"),
+    ]
+    html = "".join(
+        f'<div class="node"><b>{t}</b><span>{d}</span></div>' + ('<div class="arrow">&rarr;</div>' if i < len(nodes) - 1 else "")
+        for i, (t, d) in enumerate(nodes)
+    )
+    rag = "".join(
+        f'<div class="node"><b>{t}</b><span>{d}</span></div>' + ('<div class="arrow">&rarr;</div>' if i < 4 else "")
+        for i, (t, d) in enumerate(
+            [("Question", "user or eval case"), ("Retrieve", "top 5 chunks"), ("Tool", "optional"), ("Prompt", "context + contract"), ("Answer", "with citations")]
+        )
+    )
+    st.markdown('<div class="section-title">Factory pipeline</div>', unsafe_allow_html=True)
+    st.markdown(
+        f'<div class="flow">{html}<div class="loop">loop: 5 Judge &rarr; 6 Optimize &rarr; 5 Judge (max 3 rounds, until target score)</div></div>',
+        unsafe_allow_html=True,
+    )
+    st.markdown('<div class="section-title">RAG: answering one question</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="flow">{rag}</div>', unsafe_allow_html=True)
+
+
 def artifacts_page() -> None:
     hero("Committed demonstrations", "Two full runs, each with 20 cases (15 answerable, 4 out-of-scope, 1 edge)", kicker="Artifacts & Demos")
     demos = [
@@ -751,6 +788,7 @@ def artifacts_page() -> None:
             ROOT / "demos" / "ship_spares",
         ),
     ]
+    pipeline_diagram()
     for title, subtitle, path in demos:
         with st.container():
             st.subheader(title)

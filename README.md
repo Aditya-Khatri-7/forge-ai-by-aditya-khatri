@@ -40,6 +40,29 @@ One-Paragraph Brief + Document Folder
 
 ---
 
+## Pipeline Diagram
+
+```mermaid
+flowchart TD
+    A[Brief + Documents] --> B[1 Intake<br/>requirements.json]
+    B --> C[2 Groundability guard<br/>groundability.json]
+    C --> D[3 Agent generator<br/>agent_definition.json]
+    D --> E[4 Eval generator<br/>20 cases: 15 / 4 / 1]
+    E --> F[5 Judge<br/>rules + 2 swapped LLM passes]
+    F --> G{Target score<br/>reached?}
+    G -- No, rounds left --> H[6 Critic-optimizer<br/>targeted patch]
+    H --> F
+    G -- Yes / limit hit --> I[7 Honest report<br/>report.md]
+    I --> J[8 Chat Runner + Evaluation page]
+
+    subgraph RAG[RAG: answering one question]
+      direction LR
+      Q[Question] --> R1[Retrieve top-k chunks] --> R2[Optional tool] --> R3[Prompt + contract] --> R4[LLM answer with citations]
+    end
+    F -. each case uses .-> RAG
+    J -. uses .-> RAG
+```
+
 ## Core Requirements Coverage
 
 | # | Requirement | Implementation |
