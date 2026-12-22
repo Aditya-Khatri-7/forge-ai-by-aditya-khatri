@@ -58,7 +58,8 @@ st.markdown(
     .brand p { margin:0; font-size:11px; color:var(--muted) !important; letter-spacing:.14em; text-transform:uppercase; }
     div[data-testid="stHorizontalBlock"]:has(.brand) { border:1px solid var(--line); background:rgba(19,26,35,.85);
         backdrop-filter:blur(8px); border-radius:16px; padding:10px 16px; align-items:center; margin-bottom:22px; }
-    div[data-testid="stHorizontalBlock"]:has(.brand) .stButton > button { border-radius:10px; padding:.45rem .8rem; font-weight:600; font-size:14px; }
+    div[data-testid="stHorizontalBlock"]:has(.brand) .stButton > button { border-radius:10px; padding:.45rem .5rem; font-weight:600; font-size:13.5px; white-space:nowrap; }
+    .stTabs [data-baseweb="tab-list"] { gap:18px; }
 
     /* page header + stepper */
     .page-head { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin:6px 0 18px; }
@@ -186,7 +187,7 @@ init_state()
 
 def sidebar() -> tuple[str, FactoryConfig, object]:
     """Top navigation bar (brand | page tabs | settings popover)."""
-    brand_col, nav_col, set_col = st.columns([1.4, 4, 1])
+    brand_col, nav_col, set_col = st.columns([1.3, 5, 1])
     with brand_col:
         st.markdown(
             """
@@ -198,7 +199,7 @@ def sidebar() -> tuple[str, FactoryConfig, object]:
             unsafe_allow_html=True,
         )
     with nav_col:
-        pages = ["Factory", "Evaluation", "Chat Runner", "Artifacts & Demos"]
+        pages = ["Factory", "Evaluation", "Chat Runner", "Artifacts & Demos", "Help"]
         for col, value in zip(st.columns(len(pages)), pages):
             with col:
                 if st.button(
@@ -984,9 +985,75 @@ def evaluation_page(config: FactoryConfig, bundle: object) -> None:
                 )
 
 
+HELP_SECTIONS: dict[str, list[tuple[str, str]]] = {
+    "Top bar & Settings": [
+        ("Factory", "Build a new agent from a brief plus documents."),
+        ("Evaluation", "View scores, re-run the judge, compare before vs after."),
+        ("Chat Runner", "Chat with a generated agent."),
+        ("Artifacts & Demos", "Pipeline diagram, two committed demo runs, reports, zip download."),
+        ("Help", "This page."),
+        ("Settings > Groq / Gemini model", "Which LLMs are used (Groq answers, Gemini judges)."),
+        ("Settings > ready / missing badge", "Shows whether the API key was found in .env."),
+        ("Settings > Pass target", "Optimizer stops once this score is reached (default 0.90)."),
+        ("Settings > Max optimization iterations", "Maximum fix rounds (1-3)."),
+        ("Settings > Generated eval cases", "How many test questions to create (20-40)."),
+        ("Settings > Token budget", "Total token limit, protects cost and stops runaway loops."),
+    ],
+    "Factory": [
+        ("Agent brief", "One paragraph describing the assistant you want."),
+        ("Document folder", "PDF / CSV / TXT / MD / JSON files the agent answers from."),
+        ("Interview & draft requirements", "LLM asks up to 5 questions, drafts requirements and runs the groundability check."),
+        ("Approve requirements before generation", "ON = you review first (human checkpoint). OFF = unattended."),
+        ("Clarifying question boxes", "Your answers. Leave blank for a conservative default."),
+        ("Save answers & re-audit", "Re-checks requirements and groundability with your answers."),
+        ("Build, test & optimize agent", "Runs the whole factory: generate, 20 evals, judge, optimize loop, report."),
+        ("Narrow unsupported topics & continue", "Appears only if documents miss some topics; removes them and makes the agent refuse them."),
+        ("Run end-to-end unattended", "Full run with no checkpoint."),
+        ("Result tabs", "Test cases and scores, Agent JSON and prompt, Eval config, Failures, Changes, Full report."),
+        ("Download all artifacts (.zip)", "Shown after a run; saves every output file."),
+    ],
+    "Evaluation": [
+        ("Agent to evaluate", "Pick a demo or the latest factory run."),
+        ("Stored evaluation tab", "Saved scores, tiles and per-case judge reasons."),
+        ("Eval question set tab", "The 20 test questions with category, must-refuse and key facts."),
+        ("Re-evaluate (live) tab", "Run the tests again with the live judge."),
+        ("Case picker / first-N slider", "Choose which cases to re-run (fewer cases = fewer tokens)."),
+        ("Re-evaluate now", "Re-answers and re-judges, then shows Before vs After."),
+        ("Download re-evaluation JSON", "Saves the new result."),
+    ],
+    "Chat Runner": [
+        ("Upload an agent_definition.json", "Load your own agent file."),
+        ("Agent definition dropdown", "Choose a demo or the latest run."),
+        ("Attach / override documents", "Documents for the agent (auto-loaded for demos)."),
+        ("Badges", "Agent name and version, tools, top_k."),
+        ("Chat box", "Ask a question; you get the answer, Sources, Tools and a Retrieved context expander."),
+    ],
+    "Artifacts & Demos": [
+        ("Pipeline + RAG diagram", "The whole flow at a glance."),
+        ("View all test case results", "All 20 cases as tiles plus a raw table."),
+        ("Download <demo> artifacts", "Zips every output file of that demo."),
+    ],
+}
+
+
+def help_page() -> None:
+    hero("Help: what every button does", "A quick reference for every page and control in ForgeAI.", kicker="Help")
+    tabs = st.tabs(list(HELP_SECTIONS))
+    for tab, (name, rows) in zip(tabs, HELP_SECTIONS.items()):
+        with tab:
+            st.dataframe(
+                pd.DataFrame(rows, columns=["Control", "What it does"]),
+                use_container_width=True,
+                hide_index=True,
+                height=(len(rows) + 1) * 36 + 4,
+            )
+
+
 page, config, bundle = sidebar()
 if page == "Factory":
     factory_page(config, bundle)
+elif page == "Help":
+    help_page()
 elif page == "Evaluation":
     evaluation_page(config, bundle)
 elif page == "Chat Runner":
