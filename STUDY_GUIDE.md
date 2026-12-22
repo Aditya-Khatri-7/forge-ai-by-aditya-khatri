@@ -50,6 +50,68 @@ Agar koi chunk threshold cross na kare → "No relevant context" → agent ko re
 - **Chat Runner / Evaluation / Artifacts:** upload nahi karna, demo select karo.
 - Live Factory run ke liye `.env` mein `GEMINI_API_KEY` **aur** `GROQ_API_KEY` dono chahiye.
 
+## 5b. Frontend ke har button / control ka matlab
+
+### Top bar (har page par)
+| Control | Kya karta hai |
+|---|---|
+| **Factory** | Naya agent banane ka page (brief + documents) |
+| **Evaluation** | Kisi bhi agent ke scores dekho, dobara evaluate karo, before/after compare |
+| **Chat Runner** | Bane hue agent se chat karo |
+| **Artifacts & Demos** | Pipeline diagram + 2 committed demo runs, reports, zip download |
+| **Settings** (popover) | Models aur run limits (neeche) |
+
+### Settings popover
+| Control | Matlab |
+|---|---|
+| Groq model / Gemini model | Kaunsa LLM use ho (Groq = answers, Gemini = judge) |
+| Groq / Gemini ready-missing badge | API key mili ya nahi (`.env` se) |
+| **Pass target** (0.50-1.00, default 0.90) | Itna score aane par optimizer ruk jata hai |
+| **Max optimization iterations** (1-3) | Maximum kitne fix rounds |
+| **Generated eval cases** (20-40) | Kitne test questions banne chahiye |
+| **Token budget** | Total token limit; cost aur infinite loop se bachav |
+
+### Factory page
+| Control | Kya karta hai |
+|---|---|
+| **Agent brief** (text box) | Ek paragraph: kaisa assistant chahiye |
+| **Document folder** (uploader) | PDF/CSV/TXT/MD/JSON files jinse agent answer dega |
+| **Interview & draft requirements** (Step 1) | LLM max 5 sawaal puchta aur requirements + groundability check banata hai |
+| **Approve requirements before generation** (checkbox) | ON = tum review karke aage badho (human checkpoint); OFF = unattended |
+| **Clarifying questions** (text boxes) | Tumhare jawab; khali chodo to conservative default |
+| **Save answers & re-audit** | Jawab daalke requirements aur groundability dobara check |
+| **Build, test & optimize agent** (green) | Poori factory: generate, 20 evals, judge, optimize loop, report |
+| **Narrow unsupported topics & continue** | Sirf tab dikhta jab documents kuch topics cover nahi karte; wo topics hata ke agent ko unhe refuse karne ko kehta |
+| **Run end-to-end unattended** | Bina rukke poora run, koi checkpoint nahi |
+| Results tabs: Test Cases & Scores / Agent / Eval Config & Prompts / Failures / Changes / Full report | Scores, agent JSON + system prompt, eval prompts, bache fail cases, optimizer ke changes, poori report |
+
+### Evaluation page
+| Control | Kya karta hai |
+|---|---|
+| **Agent to evaluate** (dropdown) | Demo ya "Latest factory run" chuno |
+| Tab **Stored evaluation** | Pehle se saved scores, tiles, per-case reasons |
+| Tab **Eval question set** | Wo 20 test questions, category, must-refuse, key facts |
+| Tab **Re-evaluate (live)** | Same tests live dobara chalao |
+| Cases multiselect / "first N" slider | Kaunse cases dobara chalane (kam = kam tokens) |
+| **Re-evaluate now** (green) | Agent se jawab + judge scoring dobara, phir Before vs After table |
+| **Download re-evaluation JSON** | Naye result ki file save |
+
+### Chat Runner page
+| Control | Kya karta hai |
+|---|---|
+| **Or upload an agent_definition.json** | Apni agent file load karo |
+| **Agent definition** (dropdown) | Demo ya latest run ka agent chuno |
+| **Attach documents / Override documents** | Agent ke documents (demo mein auto-load) |
+| Badges (name/version, tools, top_k) | Agent ki info |
+| **Ask the generated agent...** (chat box) | Sawaal poocho; answer, Sources, Tools aur "Retrieved context" expander milta hai |
+
+### Artifacts & Demos page
+| Control | Kya karta hai |
+|---|---|
+| Pipeline + RAG diagram | Poora flow ek nazar mein |
+| **View all test case results** (expander) | Demo ke saare 20 cases tiles + table mein |
+| **Download <demo> artifacts** | Demo ki saari output files zip mein |
+
 ## 6. Showcase script (5 min)
 1. Pitch (30 sec): "agent factory jo agents banata aur verify karta hai."
 2. Artifacts & Demos: pipeline diagram dikhao, phir HR demo: 97% score, 20/20, tiles.
