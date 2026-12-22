@@ -6,11 +6,12 @@
 ## 2. Demo script (5 minutes)
 1. **Factory page** — show the 6-step pipeline bar. Explain it in one sentence.
 2. **Artifacts & Demos** — open the HR demo: score ring (97%, 20/20), category bars, click *View all test case results* → green/red tiles. Say: "Every score is backed by a real test case; open one to see question, answer, judge reason."
-3. **Chat Runner** — pick *Demo · hr_policy*, ask an in-scope question (shows sources) and an out-of-scope one (agent refuses). This proves grounding + refusal.
-4. **Settings** — show target score, iterations, token budget ("cost control").
-5. **Code tour** (1 min): `pipeline.py` (orchestrator), `judge.py`, `optimizer.py`.
-6. **Tests**: run `pytest -v` → 20 passed.
-7. **Honesty**: open `report.md` → "score is on the generated set only, not a claim of universal correctness".
+3. **Evaluation page** — pick an agent: *Stored evaluation* (scores, tiles), *Eval question set* (the 20 tests), *Re-evaluate (live)* (re-run the judge, see Before vs After per case, download JSON).
+4. **Chat Runner** — pick *Demo · hr_policy*, ask an in-scope question (shows sources) and an out-of-scope one (agent refuses). This proves grounding + refusal.
+5. **Settings** — show target score, iterations, token budget ("cost control").
+6. **Code tour** (1 min): `pipeline.py` (orchestrator), `judge.py`, `optimizer.py`.
+7. **Tests**: run `pytest -v` → 20 passed.
+8. **Honesty**: open `report.md` → "score is on the generated set only, not a claim of universal correctness".
 
 ## 3. What was done in this project (by you)
 - Complete frontend redesign (dark command-center theme, top navigation, pipeline stepper, score ring, category bars, test-case tiles).
@@ -31,6 +32,7 @@
 | **Grounded** | Answer is supported by the documents. |
 | **Hallucination** | LLM confidently states something not in the documents. |
 | **Groundability guard** | Pre-check that documents actually cover the required topics; blocks/narrows ones they don't. |
+| **Re-evaluation** | Running the same eval questions again (after a change) and comparing before/after scores to prove improvement or catch regressions. |
 | **Eval set** | Test questions with expected facts. Here 20: 15 answerable, 4 out-of-scope, 1 edge case. |
 | **Out-of-scope** | Question the agent must *refuse* (not in documents). |
 | **LLM-as-judge** | A second LLM scores answers. |

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import io
+import json
 import os
 import tempfile
 import zipfile
@@ -12,7 +13,8 @@ from streamlit.components.v1 import html as components_html
 
 from forgeai.config import FactoryConfig, load_env_file
 from forgeai.document_loader import load_documents, load_uploaded_documents
-from forgeai.models import AgentDefinition, GroundabilityReport
+from forgeai.judge import run_evaluation
+from forgeai.models import AgentDefinition, EvalCase, GroundabilityReport
 from forgeai.pipeline import prepare_context, run_factory
 from forgeai.providers import build_bundle
 from forgeai.runner import AgentRunner
@@ -177,7 +179,7 @@ init_state()
 
 def sidebar() -> tuple[str, FactoryConfig, object]:
     """Top navigation bar (brand | page tabs | settings popover)."""
-    brand_col, nav_col, set_col = st.columns([1.5, 3, 1])
+    brand_col, nav_col, set_col = st.columns([1.4, 4, 1])
     with brand_col:
         st.markdown(
             """
@@ -189,7 +191,7 @@ def sidebar() -> tuple[str, FactoryConfig, object]:
             unsafe_allow_html=True,
         )
     with nav_col:
-        pages = ["Factory", "Chat Runner", "Artifacts & Demos"]
+        pages = ["Factory", "Evaluation", "Chat Runner", "Artifacts & Demos"]
         for col, value in zip(st.columns(len(pages)), pages):
             with col:
                 if st.button(
@@ -785,9 +787,170 @@ def artifacts_page() -> None:
                 )
 
 
+def _load_eval_bundle(selected: str, options: dict) -> dict:
+    """Load agent, eval cases, stored scorecards and documents for the chosen agent."""
+    definition_path, docs_dir = options[selected]
+    artifacts = definition_path.parent
+    documents = None
+    if docs_dir:
+        documents = load_documents([str(f) for f in sorted(docs_dir.iterdir()) if f.is_file()])
+    elif selected == "Latest factory run":
+        documents = st.session_state.factory_docs
+    eval_file, score_file = artifacts / "eval_set.json", artifacts / "scorecards.json"
+    cases = [EvalCase.from_dict(c) for c in load_json(eval_file)["cases"]] if eval_file.exists() else []
+    stored = load_json(score_file) if score_file.exists() else []
+    return {
+        "agent": AgentDefinition.from_dict(load_json(definition_path)),
+        "cases": cases,
+        "stored": stored,
+        "documents": documents or [],
+    }
+
+
+def comparison_view(before: dict, after: object) -> None:
+    """Case-by-case before / after comparison of two evaluations."""
+    after_d = after.to_dict() if hasattr(after, "to_dict") else after
+    old = {c["case_id"]: c for c in before.get("cases", [])}
+    rows, better, worse, same = [], 0, 0, 0
+    for c in after_d.get("cases", []):
+        prev = old.get(c["case_id"])
+        new_score = float(c["judgment"]["score"])
+        old_score = float(prev["judgment"]["score"]) if prev else None
+        delta = None if old_score is None else new_score - old_score
+        if delta is None or abs(delta) < 0.005:
+            same += 1
+        elif delta > 0:
+            better += 1
+        else:
+            worse += 1
+        rows.append(
+            {
+                "Case": c["case_id"],
+                "Category": c["category"],
+                "Before": "-" if old_score is None else f"{old_score:.0%}",
+                "After": f"{new_score:.0%}",
+                "Change": "new" if delta is None else f"{delta:+.0%}",
+                "Result": "PASS" if c["passed"] else "FAIL",
+                "Question": c["question"],
+                "New answer": c["answer"],
+                "Judge reason": c["judgment"]["reason"],
+            }
+        )
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Before", f"{float(before.get('score', 0)):.1%}")
+    m2.metric("After", f"{float(after_d['score']):.1%}", f"{float(after_d['score']) - float(before.get('score', 0)):+.1%}")
+    m3.metric("Improved / Same", f"{better} / {same}")
+    m4.metric("Regressed", str(worse))
+    st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+
+
+def evaluation_page(config: FactoryConfig, bundle: object) -> None:
+    hero(
+        "Evaluate & re-evaluate agents",
+        "Inspect stored scores, re-run the judge on any agent, and compare before vs after.",
+        kicker="Evaluation",
+    )
+    options = available_definitions()
+    if not options:
+        st.info("No agents found yet. Run the Factory or use a committed demo.")
+        return
+    selected = st.selectbox("Agent to evaluate", list(options), key="eval_agent")
+    try:
+        data = _load_eval_bundle(selected, options)
+    except Exception as exc:
+        st.error(f"Could not load evaluation data: {exc}")
+        return
+    agent, cases, stored = data["agent"], data["cases"], data["stored"]
+    st.markdown(
+        f'<span class="badge good">{agent.name} / {agent.version}</span>'
+        f'<span class="badge info">{len(cases)} eval cases</span>'
+        f'<span class="badge neutral">{len(stored)} stored iteration(s)</span>',
+        unsafe_allow_html=True,
+    )
+    tab_stored, tab_re, tab_cases = st.tabs(["Stored evaluation", "Re-evaluate (live)", "Eval question set"])
+
+    with tab_stored:
+        if stored:
+            final = stored[-1]
+            m1, m2, m3 = st.columns(3)
+            m1.metric("Final score", f"{final['score']:.1%}")
+            m2.metric("Passed", f"{final['passed_cases']}/{final['total_cases']}")
+            m3.metric("Iterations run", str(len(stored)))
+            render_scorecard_results(stored, f"eval_stored_{selected}")
+        else:
+            st.info("No stored scorecards for this agent.")
+
+    with tab_cases:
+        if cases:
+            st.dataframe(
+                pd.DataFrame(
+                    [
+                        {
+                            "ID": c.id,
+                            "Category": c.category,
+                            "Question": c.question,
+                            "Must refuse": "Yes" if c.expected_refusal else "No",
+                            "Key facts": "; ".join(c.key_facts) or "-",
+                            "Expected sources": ", ".join(c.expected_sources) or "-",
+                        }
+                        for c in cases
+                    ]
+                ),
+                use_container_width=True,
+                hide_index=True,
+            )
+        else:
+            st.info("No eval_set.json found next to this agent.")
+
+    with tab_re:
+        st.caption("Runs the agent on the eval questions again with the live judge, then compares with the stored result.")
+        if not cases:
+            st.info("This agent has no eval cases to re-run.")
+        else:
+            pick = st.multiselect(
+                "Cases to re-evaluate (empty = first N)",
+                [f"{c.id} · {c.category}" for c in cases],
+                key=f"reeval_pick_{selected}",
+            )
+            limit = st.slider("If none picked, evaluate first N cases", 1, len(cases), min(6, len(cases)), key=f"reeval_n_{selected}")
+            chosen = [c for c in cases if f"{c.id} · {c.category}" in pick] or cases[:limit]
+            st.write(f"Will evaluate **{len(chosen)}** case(s). Uses your API keys and token budget.")
+            if st.button("Re-evaluate now", type="primary", use_container_width=True, key=f"reeval_go_{selected}"):
+                if require_keys(bundle):
+                    bar = st.progress(0.0, text="Evaluating...")
+                    try:
+                        result = run_evaluation(
+                            agent=agent,
+                            cases=chosen,
+                            bundle=bundle,
+                            documents=data["documents"],
+                            iteration=len(stored) + 1,
+                            progress=lambda done, total: bar.progress(done / total, text=f"Evaluated {done}/{total}"),
+                        )
+                        st.session_state[f"reeval_result_{selected}"] = result.to_dict()
+                        bar.empty()
+                    except Exception as exc:
+                        bar.empty()
+                        st.error(f"Re-evaluation failed: {exc}")
+            result = st.session_state.get(f"reeval_result_{selected}")
+            if result:
+                st.markdown('<div class="section-title">Before vs after</div>', unsafe_allow_html=True)
+                comparison_view(stored[-1] if stored else {}, result)
+                with st.expander("Full re-evaluation output (answers, sources, judge reasons)"):
+                    render_scorecard_results([result], f"eval_new_{selected}")
+                st.download_button(
+                    "Download re-evaluation JSON",
+                    data=json.dumps(result, indent=2),
+                    file_name=f"reevaluation_{selected.replace(' ', '_')}.json",
+                    mime="application/json",
+                )
+
+
 page, config, bundle = sidebar()
 if page == "Factory":
     factory_page(config, bundle)
+elif page == "Evaluation":
+    evaluation_page(config, bundle)
 elif page == "Chat Runner":
     chat_page(config, bundle)
 else:
